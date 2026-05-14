@@ -17,6 +17,12 @@
       "Name": "Smith",
       "Role": "Architect",
       "Location": "Pune"
+    },
+    {
+      "EmpId": "104",
+      "Name": "Kartik",
+      "Role": "Consultant",
+      "Location": "Pune"
     }
   ]
 }
