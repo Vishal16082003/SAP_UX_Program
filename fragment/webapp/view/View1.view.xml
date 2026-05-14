@@ -1,0 +1,20 @@
+<!-- <mvc:View controllerName="demo.frag.fragment.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    </Page>
+</mvc:View> -->
+<mvc:View
+    controllerName="demo.frag.fragment.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page title="Fragment Example">
+        <content>
+            <Button
+                text="Open Fragment"
+                press="onOpenFragment" />
+        </content>
+    </Page>
+
+</mvc:View>
